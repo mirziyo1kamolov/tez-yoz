@@ -1,0 +1,6 @@
+{
+  "name": "TypingMaster",
+  "description": "Klaviaturada tez, aniq va xatosiz yozishni o‘rgatuvchi zamonaviy interaktiv platforma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
